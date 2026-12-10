@@ -1,0 +1,32 @@
+{
+ "note": "Fitted on the UAV123 validation half only and frozen before any test run. qc, qwh, rc, rwh are standard deviations in units of target size sqrt(w h): centre acceleration, width/height change per frame, ORTrack centre and size error. rho: share of the velocity kept per lost frame. q_k: conformal quantile of the search region for each bin of frames since the last accepted box (k_bins).",
+ "qc": 0.03321735851810341,
+ "qwh": 0.021345308587456008,
+ "rc": 0.032379310226235365,
+ "rwh": 0.0807677662917869,
+ "rho": 0.95,
+ "q_k": [
+  3.7120109549000837,
+  1.0715413419805904,
+  2.4876093228419833,
+  2.7798073626684
+ ],
+ "k_bins": [
+  [
+   1,
+   5
+  ],
+  [
+   6,
+   15
+  ],
+  [
+   16,
+   30
+  ],
+  [
+   31,
+   1000000
+  ]
+ ]
+}

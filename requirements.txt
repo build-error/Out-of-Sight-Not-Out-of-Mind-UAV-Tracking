@@ -1,0 +1,22 @@
+# PyTorch is installed separately, for your CUDA version (see README): we used torch 1.10.0 with torchvision 0.11.
+# The rest are the packages this code and ORTrack's tracking code import, at the versions we used.
+numpy==1.24.3
+scipy==1.10.1
+opencv-python==4.7.0.68
+Pillow==9.4.0
+timm==0.9.10
+huggingface_hub==0.36.2
+safetensors==0.5.3
+easydict==1.10
+PyYAML==6.0
+tensorboardX==2.5.1
+protobuf==3.20.1
+jpeg4py==0.1.4
+lmdb==1.4.0
+matplotlib==3.7.5
+pandas==1.5.2
+tqdm==4.64.1
+visdom==0.2.3
+wandb==0.13.9
+sentry-sdk==2.69.2
+six==1.16.0

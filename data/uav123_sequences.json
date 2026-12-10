@@ -1,0 +1,740 @@
+{
+"uav_bike1": {
+"folder": "bike1",
+"start": 1,
+"end": 3085,
+"anno": "bike1.txt"
+},
+"uav_bike2": {
+"folder": "bike2",
+"start": 1,
+"end": 553,
+"anno": "bike2.txt"
+},
+"uav_bike3": {
+"folder": "bike3",
+"start": 1,
+"end": 433,
+"anno": "bike3.txt"
+},
+"uav_bird1_1": {
+"folder": "bird1",
+"start": 1,
+"end": 253,
+"anno": "bird1_1.txt"
+},
+"uav_bird1_2": {
+"folder": "bird1",
+"start": 775,
+"end": 1477,
+"anno": "bird1_2.txt"
+},
+"uav_bird1_3": {
+"folder": "bird1",
+"start": 1573,
+"end": 2437,
+"anno": "bird1_3.txt"
+},
+"uav_boat1": {
+"folder": "boat1",
+"start": 1,
+"end": 901,
+"anno": "boat1.txt"
+},
+"uav_boat2": {
+"folder": "boat2",
+"start": 1,
+"end": 799,
+"anno": "boat2.txt"
+},
+"uav_boat3": {
+"folder": "boat3",
+"start": 1,
+"end": 901,
+"anno": "boat3.txt"
+},
+"uav_boat4": {
+"folder": "boat4",
+"start": 1,
+"end": 553,
+"anno": "boat4.txt"
+},
+"uav_boat5": {
+"folder": "boat5",
+"start": 1,
+"end": 505,
+"anno": "boat5.txt"
+},
+"uav_boat6": {
+"folder": "boat6",
+"start": 1,
+"end": 805,
+"anno": "boat6.txt"
+},
+"uav_boat7": {
+"folder": "boat7",
+"start": 1,
+"end": 535,
+"anno": "boat7.txt"
+},
+"uav_boat8": {
+"folder": "boat8",
+"start": 1,
+"end": 685,
+"anno": "boat8.txt"
+},
+"uav_boat9": {
+"folder": "boat9",
+"start": 1,
+"end": 1399,
+"anno": "boat9.txt"
+},
+"uav_building1": {
+"folder": "building1",
+"start": 1,
+"end": 469,
+"anno": "building1.txt"
+},
+"uav_building2": {
+"folder": "building2",
+"start": 1,
+"end": 577,
+"anno": "building2.txt"
+},
+"uav_building3": {
+"folder": "building3",
+"start": 1,
+"end": 829,
+"anno": "building3.txt"
+},
+"uav_building4": {
+"folder": "building4",
+"start": 1,
+"end": 787,
+"anno": "building4.txt"
+},
+"uav_building5": {
+"folder": "building5",
+"start": 1,
+"end": 481,
+"anno": "building5.txt"
+},
+"uav_car1_1": {
+"folder": "car1",
+"start": 1,
+"end": 751,
+"anno": "car1_1.txt"
+},
+"uav_car1_2": {
+"folder": "car1",
+"start": 751,
+"end": 1627,
+"anno": "car1_2.txt"
+},
+"uav_car1_3": {
+"folder": "car1",
+"start": 1627,
+"end": 2629,
+"anno": "car1_3.txt"
+},
+"uav_car10": {
+"folder": "car10",
+"start": 1,
+"end": 1405,
+"anno": "car10.txt"
+},
+"uav_car11": {
+"folder": "car11",
+"start": 1,
+"end": 337,
+"anno": "car11.txt"
+},
+"uav_car12": {
+"folder": "car12",
+"start": 1,
+"end": 499,
+"anno": "car12.txt"
+},
+"uav_car13": {
+"folder": "car13",
+"start": 1,
+"end": 415,
+"anno": "car13.txt"
+},
+"uav_car14": {
+"folder": "car14",
+"start": 1,
+"end": 1327,
+"anno": "car14.txt"
+},
+"uav_car15": {
+"folder": "car15",
+"start": 1,
+"end": 469,
+"anno": "car15.txt"
+},
+"uav_car16_1": {
+"folder": "car16",
+"start": 1,
+"end": 415,
+"anno": "car16_1.txt"
+},
+"uav_car16_2": {
+"folder": "car16",
+"start": 415,
+"end": 1993,
+"anno": "car16_2.txt"
+},
+"uav_car17": {
+"folder": "car17",
+"start": 1,
+"end": 1057,
+"anno": "car17.txt"
+},
+"uav_car18": {
+"folder": "car18",
+"start": 1,
+"end": 1207,
+"anno": "car18.txt"
+},
+"uav_car1_s": {
+"folder": "car1_s",
+"start": 1,
+"end": 1475,
+"anno": "car1_s.txt"
+},
+"uav_car2": {
+"folder": "car2",
+"start": 1,
+"end": 1321,
+"anno": "car2.txt"
+},
+"uav_car2_s": {
+"folder": "car2_s",
+"start": 1,
+"end": 320,
+"anno": "car2_s.txt"
+},
+"uav_car3": {
+"folder": "car3",
+"start": 1,
+"end": 1717,
+"anno": "car3.txt"
+},
+"uav_car3_s": {
+"folder": "car3_s",
+"start": 1,
+"end": 1300,
+"anno": "car3_s.txt"
+},
+"uav_car4": {
+"folder": "car4",
+"start": 1,
+"end": 1345,
+"anno": "car4.txt"
+},
+"uav_car4_s": {
+"folder": "car4_s",
+"start": 1,
+"end": 830,
+"anno": "car4_s.txt"
+},
+"uav_car5": {
+"folder": "car5",
+"start": 1,
+"end": 745,
+"anno": "car5.txt"
+},
+"uav_car6_1": {
+"folder": "car6",
+"start": 1,
+"end": 487,
+"anno": "car6_1.txt"
+},
+"uav_car6_2": {
+"folder": "car6",
+"start": 487,
+"end": 1807,
+"anno": "car6_2.txt"
+},
+"uav_car6_3": {
+"folder": "car6",
+"start": 1807,
+"end": 2953,
+"anno": "car6_3.txt"
+},
+"uav_car6_4": {
+"folder": "car6",
+"start": 2953,
+"end": 3925,
+"anno": "car6_4.txt"
+},
+"uav_car6_5": {
+"folder": "car6",
+"start": 3925,
+"end": 4861,
+"anno": "car6_5.txt"
+},
+"uav_car7": {
+"folder": "car7",
+"start": 1,
+"end": 1033,
+"anno": "car7.txt"
+},
+"uav_car8_1": {
+"folder": "car8",
+"start": 1,
+"end": 1357,
+"anno": "car8_1.txt"
+},
+"uav_car8_2": {
+"folder": "car8",
+"start": 1357,
+"end": 2575,
+"anno": "car8_2.txt"
+},
+"uav_car9": {
+"folder": "car9",
+"start": 1,
+"end": 1879,
+"anno": "car9.txt"
+},
+"uav_group1_1": {
+"folder": "group1",
+"start": 1,
+"end": 1333,
+"anno": "group1_1.txt"
+},
+"uav_group1_2": {
+"folder": "group1",
+"start": 1333,
+"end": 2515,
+"anno": "group1_2.txt"
+},
+"uav_group1_3": {
+"folder": "group1",
+"start": 2515,
+"end": 3925,
+"anno": "group1_3.txt"
+},
+"uav_group1_4": {
+"folder": "group1",
+"start": 3925,
+"end": 4873,
+"anno": "group1_4.txt"
+},
+"uav_group2_1": {
+"folder": "group2",
+"start": 1,
+"end": 907,
+"anno": "group2_1.txt"
+},
+"uav_group2_2": {
+"folder": "group2",
+"start": 907,
+"end": 1771,
+"anno": "group2_2.txt"
+},
+"uav_group2_3": {
+"folder": "group2",
+"start": 1771,
+"end": 2683,
+"anno": "group2_3.txt"
+},
+"uav_group3_1": {
+"folder": "group3",
+"start": 1,
+"end": 1567,
+"anno": "group3_1.txt"
+},
+"uav_group3_2": {
+"folder": "group3",
+"start": 1567,
+"end": 2827,
+"anno": "group3_2.txt"
+},
+"uav_group3_3": {
+"folder": "group3",
+"start": 2827,
+"end": 4369,
+"anno": "group3_3.txt"
+},
+"uav_group3_4": {
+"folder": "group3",
+"start": 4369,
+"end": 5527,
+"anno": "group3_4.txt"
+},
+"uav_person1": {
+"folder": "person1",
+"start": 1,
+"end": 799,
+"anno": "person1.txt"
+},
+"uav_person10": {
+"folder": "person10",
+"start": 1,
+"end": 1021,
+"anno": "person10.txt"
+},
+"uav_person11": {
+"folder": "person11",
+"start": 1,
+"end": 721,
+"anno": "person11.txt"
+},
+"uav_person12_1": {
+"folder": "person12",
+"start": 1,
+"end": 601,
+"anno": "person12_1.txt"
+},
+"uav_person12_2": {
+"folder": "person12",
+"start": 601,
+"end": 1621,
+"anno": "person12_2.txt"
+},
+"uav_person13": {
+"folder": "person13",
+"start": 1,
+"end": 883,
+"anno": "person13.txt"
+},
+"uav_person14_1": {
+"folder": "person14",
+"start": 1,
+"end": 847,
+"anno": "person14_1.txt"
+},
+"uav_person14_2": {
+"folder": "person14",
+"start": 847,
+"end": 1813,
+"anno": "person14_2.txt"
+},
+"uav_person14_3": {
+"folder": "person14",
+"start": 1813,
+"end": 2923,
+"anno": "person14_3.txt"
+},
+"uav_person15": {
+"folder": "person15",
+"start": 1,
+"end": 1339,
+"anno": "person15.txt"
+},
+"uav_person16": {
+"folder": "person16",
+"start": 1,
+"end": 1147,
+"anno": "person16.txt"
+},
+"uav_person17_1": {
+"folder": "person17",
+"start": 1,
+"end": 1501,
+"anno": "person17_1.txt"
+},
+"uav_person17_2": {
+"folder": "person17",
+"start": 1501,
+"end": 2347,
+"anno": "person17_2.txt"
+},
+"uav_person18": {
+"folder": "person18",
+"start": 1,
+"end": 1393,
+"anno": "person18.txt"
+},
+"uav_person19_1": {
+"folder": "person19",
+"start": 1,
+"end": 1243,
+"anno": "person19_1.txt"
+},
+"uav_person19_2": {
+"folder": "person19",
+"start": 1243,
+"end": 2791,
+"anno": "person19_2.txt"
+},
+"uav_person19_3": {
+"folder": "person19",
+"start": 2791,
+"end": 4357,
+"anno": "person19_3.txt"
+},
+"uav_person1_s": {
+"folder": "person1_s",
+"start": 1,
+"end": 1600,
+"anno": "person1_s.txt"
+},
+"uav_person2_1": {
+"folder": "person2",
+"start": 1,
+"end": 1189,
+"anno": "person2_1.txt"
+},
+"uav_person2_2": {
+"folder": "person2",
+"start": 1189,
+"end": 2623,
+"anno": "person2_2.txt"
+},
+"uav_person20": {
+"folder": "person20",
+"start": 1,
+"end": 1783,
+"anno": "person20.txt"
+},
+"uav_person21": {
+"folder": "person21",
+"start": 1,
+"end": 487,
+"anno": "person21.txt"
+},
+"uav_person22": {
+"folder": "person22",
+"start": 1,
+"end": 199,
+"anno": "person22.txt"
+},
+"uav_person23": {
+"folder": "person23",
+"start": 1,
+"end": 397,
+"anno": "person23.txt"
+},
+"uav_person2_s": {
+"folder": "person2_s",
+"start": 1,
+"end": 250,
+"anno": "person2_s.txt"
+},
+"uav_person3": {
+"folder": "person3",
+"start": 1,
+"end": 643,
+"anno": "person3.txt"
+},
+"uav_person3_s": {
+"folder": "person3_s",
+"start": 1,
+"end": 505,
+"anno": "person3_s.txt"
+},
+"uav_person4_1": {
+"folder": "person4",
+"start": 1,
+"end": 1501,
+"anno": "person4_1.txt"
+},
+"uav_person4_2": {
+"folder": "person4",
+"start": 1501,
+"end": 2743,
+"anno": "person4_2.txt"
+},
+"uav_person5_1": {
+"folder": "person5",
+"start": 1,
+"end": 877,
+"anno": "person5_1.txt"
+},
+"uav_person5_2": {
+"folder": "person5",
+"start": 877,
+"end": 2101,
+"anno": "person5_2.txt"
+},
+"uav_person6": {
+"folder": "person6",
+"start": 1,
+"end": 901,
+"anno": "person6.txt"
+},
+"uav_person7_1": {
+"folder": "person7",
+"start": 1,
+"end": 1249,
+"anno": "person7_1.txt"
+},
+"uav_person7_2": {
+"folder": "person7",
+"start": 1249,
+"end": 2065,
+"anno": "person7_2.txt"
+},
+"uav_person8_1": {
+"folder": "person8",
+"start": 1,
+"end": 1075,
+"anno": "person8_1.txt"
+},
+"uav_person8_2": {
+"folder": "person8",
+"start": 1075,
+"end": 1525,
+"anno": "person8_2.txt"
+},
+"uav_person9": {
+"folder": "person9",
+"start": 1,
+"end": 661,
+"anno": "person9.txt"
+},
+"uav_truck1": {
+"folder": "truck1",
+"start": 1,
+"end": 463,
+"anno": "truck1.txt"
+},
+"uav_truck2": {
+"folder": "truck2",
+"start": 1,
+"end": 385,
+"anno": "truck2.txt"
+},
+"uav_truck3": {
+"folder": "truck3",
+"start": 1,
+"end": 535,
+"anno": "truck3.txt"
+},
+"uav_truck4_1": {
+"folder": "truck4",
+"start": 1,
+"end": 577,
+"anno": "truck4_1.txt"
+},
+"uav_truck4_2": {
+"folder": "truck4",
+"start": 577,
+"end": 1261,
+"anno": "truck4_2.txt"
+},
+"uav_uav1_1": {
+"folder": "uav1",
+"start": 1,
+"end": 1555,
+"anno": "uav1_1.txt"
+},
+"uav_uav1_2": {
+"folder": "uav1",
+"start": 1555,
+"end": 2377,
+"anno": "uav1_2.txt"
+},
+"uav_uav1_3": {
+"folder": "uav1",
+"start": 2473,
+"end": 3469,
+"anno": "uav1_3.txt"
+},
+"uav_uav2": {
+"folder": "uav2",
+"start": 1,
+"end": 133,
+"anno": "uav2.txt"
+},
+"uav_uav3": {
+"folder": "uav3",
+"start": 1,
+"end": 265,
+"anno": "uav3.txt"
+},
+"uav_uav4": {
+"folder": "uav4",
+"start": 1,
+"end": 157,
+"anno": "uav4.txt"
+},
+"uav_uav5": {
+"folder": "uav5",
+"start": 1,
+"end": 139,
+"anno": "uav5.txt"
+},
+"uav_uav6": {
+"folder": "uav6",
+"start": 1,
+"end": 109,
+"anno": "uav6.txt"
+},
+"uav_uav7": {
+"folder": "uav7",
+"start": 1,
+"end": 373,
+"anno": "uav7.txt"
+},
+"uav_uav8": {
+"folder": "uav8",
+"start": 1,
+"end": 301,
+"anno": "uav8.txt"
+},
+"uav_wakeboard1": {
+"folder": "wakeboard1",
+"start": 1,
+"end": 421,
+"anno": "wakeboard1.txt"
+},
+"uav_wakeboard10": {
+"folder": "wakeboard10",
+"start": 1,
+"end": 469,
+"anno": "wakeboard10.txt"
+},
+"uav_wakeboard2": {
+"folder": "wakeboard2",
+"start": 1,
+"end": 733,
+"anno": "wakeboard2.txt"
+},
+"uav_wakeboard3": {
+"folder": "wakeboard3",
+"start": 1,
+"end": 823,
+"anno": "wakeboard3.txt"
+},
+"uav_wakeboard4": {
+"folder": "wakeboard4",
+"start": 1,
+"end": 697,
+"anno": "wakeboard4.txt"
+},
+"uav_wakeboard5": {
+"folder": "wakeboard5",
+"start": 1,
+"end": 1675,
+"anno": "wakeboard5.txt"
+},
+"uav_wakeboard6": {
+"folder": "wakeboard6",
+"start": 1,
+"end": 1165,
+"anno": "wakeboard6.txt"
+},
+"uav_wakeboard7": {
+"folder": "wakeboard7",
+"start": 1,
+"end": 199,
+"anno": "wakeboard7.txt"
+},
+"uav_wakeboard8": {
+"folder": "wakeboard8",
+"start": 1,
+"end": 1543,
+"anno": "wakeboard8.txt"
+},
+"uav_wakeboard9": {
+"folder": "wakeboard9",
+"start": 1,
+"end": 355,
+"anno": "wakeboard9.txt"
+}
+}

@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+external/
+datasets/
+work/
+results/head_p_validation/
+.vscode/

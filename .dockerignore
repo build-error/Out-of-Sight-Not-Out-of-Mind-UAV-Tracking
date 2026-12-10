@@ -1,0 +1,6 @@
+.git
+external
+datasets
+work
+**/__pycache__
+.vscode
